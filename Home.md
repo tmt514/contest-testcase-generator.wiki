@@ -69,4 +69,65 @@ b[1..n, 1..m]: integer(<=10^9, >=0)
 
 ### Formatting
 
+#### Syntax
+
+* `-` <_Code Segment_>
+* `- REPEAT <range> DO ... END`
+* `- REPEAT <index>(<range>)[, <index>(<range>)] DO ... END`
+* `- IF <cond> THEN DO ... END`
+* `- IF <cond> THEN DO ... END ELSE DO ... END`
+* `- WHILE <cond> DO ... END`
+
+#### Examples
+
+##### GCD
+```
+T
+- REPEAT $T DO
+n m
+- END
+```
+
+##### LIS
+```
+T
+- REPEAT $T DO
+  n
+  a[1] a[2] ... a[n]
+- END
+```
+
+##### Maze
+```
+T
+- REPEAT $T DO
+  n m
+  g(n, m)
+- END
+```
+
+##### Simple Graph
+```
+n m
+a[1] b[1]
+a[2] b[2]
+...
+a[m] b[m]
+```
+
+```
+n m
+- REPEAT i($m) DO
+a[i] b[i]
+- END
+```
+
+##### Adjacency matrix
+```
+n
+- REPEAT i($n), j($n) DO
+a[i][j]
+- END
+```
+
 ### Constraints
