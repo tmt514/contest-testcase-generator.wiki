@@ -14,6 +14,9 @@ Welcome to the contest-testcase-generator wiki!
 * UI to select/reform test cases
 * Testcase pool: let judge know what are the tricky test cases.
 
+![](https://docs.google.com/drawings/d/1qWFClNsV6nuOY33hKqP_GbfwiQc9XQhUCmWKocv3fxY/pub?w=960&h=720)
+
+
 ## 格式架構 (default.in.spec)
 
 1. Type Declaration
