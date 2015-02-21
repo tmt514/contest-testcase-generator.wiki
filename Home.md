@@ -48,6 +48,16 @@ Welcome to the contest-testcase-generator wiki!
 * <_index variables_> = [abcdefghijklmnopqrstuvwxyz]
 * <_range constraint_> = <_range_> | <_op_> <_expr_> [, <_op_> <_expr_>, ...]
 
+#### Primitive(Supported) Types
+
+* integer
+* double
+* string
+* grid
+* graph
+* tree
+* counter
+
 #### Examples
 
 ##### Basic usage
