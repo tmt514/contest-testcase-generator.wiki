@@ -72,6 +72,19 @@ b[1..n, 1..m]: integer(<=10^9, >=0)
 
 ### Formatting
 
+#### 注意事項
+
+* 如果是 ${變數名稱}，代表 evaluate，直接使用該變數之值。
+* 如果是 {變數名稱}，代表 generate & evaluate，產生後直接輸出該變數之值。
+
+```
+- IF q == 1 THEN DO           //這裡的變數 q 會直接生成後，拿來做判斷。
+$q x y                        //我是註解：q 並不會重新生成，而會直接使用前一次產生的值。
+- END ELSE DO
+$q c
+- END
+```
+
 #### Syntax
 
 * `-` <_Code Segment_>
